@@ -9,7 +9,7 @@
 
 
 <details>
-<summary>📝 JUnit 스터디</summary>
+<summary>📝 1장 </summary>
 <div markdown="1">
 
 - [[🧾 @Nested란?|🧾 @Nested]]
